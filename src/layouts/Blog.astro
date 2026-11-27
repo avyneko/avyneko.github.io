@@ -1,6 +1,10 @@
 ---
 const { frontmatter } = Astro.props;
+
 import { cfg } from "../config";
+
+import '../styles/style.rf.css';
+import '../styles/style.css';
 
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
@@ -15,8 +19,6 @@ import Footer from '../components/Footer.astro';
     <meta property="og:image" content={cfg.favicon} />
     <meta name="title" content={frontmatter.title} />
     <meta name="description" content={frontmatter.desc} />
-    <link rel="stylesheet" href="/css/style.rf.css" type="text/css">
-    <link rel="stylesheet" href="/css/style.css" type="text/css">
     <link rel="icon" type="image/svg+xml" href={cfg.favicon} />
     <title>{frontmatter.title} ~ {cfg.name}</title>
   </head>

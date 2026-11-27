@@ -2,15 +2,15 @@
 
 @font-face {
     font-family: "geist";
-    src: url("../css/fonts/geist.ttf");
+    src: url("../fonts/geist.ttf");
 }
 @font-face {
     font-family: "geistmono";
-    src: url("../css/fonts/geistmono.ttf");
+    src: url("../fonts/geistmono.ttf");
 }
 @font-face {
     font-family: "cause";
-    src: url("../css/fonts/cause.ttf");
+    src: url("../fonts/cause.ttf");
 }
 @supports (gap: 30px) {
 html {

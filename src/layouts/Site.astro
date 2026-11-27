@@ -7,8 +7,12 @@ interface Props {
 }
 const { icon, title, head, desc } = Astro.props;
 const heading = head || title;
+
 import { cfg } from "../config";
 import { Icon } from 'astro-icon/components';
+
+import '../styles/style.rf.css';
+import '../styles/style.css';
 
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
@@ -23,8 +27,6 @@ import Footer from '../components/Footer.astro';
         <meta property="og:image" content={cfg.favicon} />
         <meta name="title" content={title} />
         <meta name="description" content={desc} />
-        <link rel="stylesheet" href="/css/style.rf.css" type="text/css" />
-        <link rel="stylesheet" href="/css/style.css" type="text/css" />
         <link rel="icon" type="image/svg+xml" href={cfg.favicon} />
         <title>{title} ~ {cfg.name}</title>
     </head>
