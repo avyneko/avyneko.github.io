@@ -3,7 +3,7 @@
 html {
     color: white;
     font-family: sans-serif;
-    background: url(../img/bg.gif) repeat;
+    background: url(/img/bg.gif) repeat;
 }
 a {
     color: white;
