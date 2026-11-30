@@ -6,6 +6,8 @@ date: 5 March 2026
 tags: ["youtube"]
 ---
 
+*(UPDATE 30-11-2026: Added a new sub-subsection "What went wrong" to Solarix 2018-19 in the Lynxmic section)*
+
 *(UPDATE 14-05-2026: Added a new subsection "The "Triuosfjd" case" to the Lynxmic section)*
 
 I've been in the content creation space for **over a decade**. Since I was small. So thus I've accumulated some experience with growing a channel from scratch and by extension anything when it comes to YT's algorithm for some time.
@@ -42,6 +44,32 @@ The channel itself has always primarily been a "tech" channel. Indeed other type
 The subscribers the channel gained in late 2018-early 2019 were basically nothing and rapidly turned into "ghosts". Not to mention I 'quit' programming in 2019 to only primarily focus on tech-related content on the Lynxmic channel, basically the thing I actually love doing, but even then.
 ***Average views per video didn't go up with the subscriber count,*** most times you were lucky to even get 100+ views on a video.
 Any growth is good, but this wasn't sustainable. I made content, but I barely got anything in return, *as much as I wanted*.
+
+### What went wrong
+Like I said, the channel only stood up because of the tutorial videos, and the only reason these tutorial videos had a level of success was because people looked them up via Google Search or YouTube Search.
+
+In fact, here are the Lynxmic uploads from August 2018:
+
+![Lynxmic videos from August 2018](/img/blog/51.png)
+
+The channel primarily posted *tech* content, and as you can see I was clearly doing this for fun, as a hobby.
+*But I also wanted to grow to at least hundreds of subscribers if not thousands.* 2018 YouTube was smaller than 2026 YouTube and you also had more room in the homepage unlike now where thumbnails are considerably larger and it feels like short-form is taking over the homepage.
+
+*That said*, only one video in the above screenshot managed to get more than 500 views: a video comparing Netscape 3 and Internet Explorer 4, which even that isn't interesting. [Even Netscape 4 is worse compared to IE4.](../2025-07-24-how-low-can-you-go-browser-compatibility#even-further-down)
+
+The rest? Every video flopped one after another. Only 10-65 views per video, *rookie numbers*. This is despite the fact that at the time I thought my graphics and overall style were already at a professional level <small>(worse exists!)</small>, and that the problem was "YouTube not caring about small channels", though after all maybe it might have been a me problem too.
+
+Well actually let's look at what I uploaded back then. First off you have two updates videos and one "Q&A announcement" video, though I blame YouTube for that since for a long time you needed at least 1K subs (or 10K at the time) for access to the Posts tab, so let's get them out of the way.
+
+Other than these, the videos were of similar length to contemporary AstroNT videos; some videos can be shorter (5-6 minutes), some can exceed or be close to the 10 minute mark.
+
+Now, if one of these videos popped up on your YouTube feed, would you have chosen it? No? *Me neither.*
+There are multiple reasons why these videos failed:
+- **Some videos were more creative ideas for the time** <small>(e.g. the *Windows 98 for Daily Use* series, Windows 10 Mobile on VirtualBox)</small>, but there were many videos that were too random <small>(e.g. Windows 95 Tour, Windows Media Center, YouTube Gaming for Android etc.)</small>.
+- Then there comes the next point: **the thumbnails.** They're at least better than having auto-generated thumbnails but in hindsight they aren't good enough compared to thumbnails of successful channels.
+- Even if the videos were catchy enough for people to click on, the editing in these videos isn't the best in the world, and I'd argue these videos can even be boring to watch. The videos were too simple. Maybe they would've performed better in the earlier days of YouTube, but definitely not in 2018.
+
+One thing is to make a tutorial which only gets views via search, another is to make an "entertaining video", which is the type of video you expect to be taken by YT's algorithm and pushed to the right audience that will actually watch your videos.
 
 ---
 
