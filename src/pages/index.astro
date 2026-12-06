@@ -7,7 +7,7 @@ import Webring from '../components/Webring.astro';
 const name = cfg.shortname || cfg.name;
 ---
 
-<Layout icon="waving-hand-rounded" title="Home" head="Hi there~!" desc=`You landed on ${name}'s personal website! ^w^`>
+<Layout icon="waving-hand-rounded" title="Home" head="Hi there~!" desc=`I am ${name}, this is my personal website! ^w^`>
   <div>Who I am:
     <ul class="unbulleted-list">
       <li><span class="rf--hidden">💻</span> <b>Tech nerd</b> who happens to know a thing or two about coding</li>
@@ -21,27 +21,26 @@ const name = cfg.shortname || cfg.name;
   <br class="mof--hidden"> <!-- workaround to have an actual gap in IE -->
   <Box title="Buttons" icon="star-rounded">
     <Button img="astront.png" name="AstroNT" link="https://youtube.com/@AstroNTWorkstation" />
-    <Button img="axeon.png" name="Axeon Network" link="https://axeon-network.github.io" />
-    <Button img="wetdryworld.png" name="Wet-Dry World" link="https://wetdry.world/@clyron" />
     <Button img="bluesky.gif" name="Bluesky" link="https://bsky.app/profile/did:plc:fqvzbqsjzjkl4o66rfp6cgk3" />
-    <Button img="valid-any.gif" name="Any Browser!" />
-    <Button img="eyes.gif" name="Best viewed with EYES" />
+    <Button img="wetdryworld.png" name="Wet-Dry World" link="https://wetdry.world/@clyron" />
     <Button img="gnu-linux.gif" name="Made on GNU/Linux" />
     <Button img="vscode.gif" name="Visual Studio Code" link="https://code.visualstudio.com" />
     <Button img="ublockoriginnow.png" name="uBlock Origin Now" />
-    <Button img="ieexplode.gif" name="Internet Exploder" />
     <Button img="saynotoweb3.gif" name="Say no to Web3" />
+    <Button img="eyes.gif" name="Best viewed with EYES" />
+    <Button img="ieexplode.gif" name="Internet Exploder" />
     <Button img="badapple.gif" name="Bad Apple" />
     <Button img="googleballs.png" name="Google Balls!!" link="https://googleballs.com" />
+    <Button img="valid-any.gif" name="Any Browser!" />
 
     <div> <!-- extra div so the clickToCopy message stays below the buttons when copying -->
       <div style="padding: 10px 0;"><b>My buttons!</b></div>
-      <img src="/img/8831/avery1.png" alt="AveryEclipse button 1" class="mybutton" data-copy=`&lt;a href="http://${cfg.domain}"&gt;&lt;img src="http://${cfg.domain}/img/8831/avery1.png"&gt;` style="cursor:pointer;">
-      <img src="/img/8831/avery2.png" alt="AveryEclipse button 2" class="mybutton" data-copy=`&lt;a href="http://${cfg.domain}"&gt;&lt;img src="http://${cfg.domain}/img/8831/avery2.png"&gt;` style="cursor:pointer;">
+      <img src="/img/8831/avery1.png" alt="Button 1" class="mybutton" data-copy=`&lt;a href="http://${cfg.domain}"&gt;&lt;img src="http://${cfg.domain}/img/8831/avery1.png"&gt;` style="cursor:pointer;">
+      <img src="/img/8831/avery2.png" alt="Button 2" class="mybutton" data-copy=`&lt;a href="http://${cfg.domain}"&gt;&lt;img src="http://${cfg.domain}/img/8831/avery2.png"&gt;` style="cursor:pointer;">
     </div>
     <div id="clickToCopy" class="rf--hidden"></div>
     <script>
-      const status = document.getElementById('clickToCopy');
+      const status = document.getElementById('clickToCopy')!;
 
       const copyInstructions = '<i>Click on one of the buttons to copy and paste the HTML code!</i>';
       status.innerHTML = copyInstructions;

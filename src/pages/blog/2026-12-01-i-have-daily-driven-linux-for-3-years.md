@@ -73,6 +73,14 @@ If you tend to use VMware often like me, I recommend using the `linux-lts` kerne
 
 I have to maintain a Windows-Linux dualboot this entire time and all I have is 512GB of storage on my current machine. Windows & Linux only report "476GB". They're on two separate partitions of 100GB each, so I only have 276GB left for a data partition. I only use one of the OSes on a daily basis, which as you guessed it, it's Linux. The other is just eating my storage ...*most of the time*.
 
+:::div{.box}
+**Storage measurements 101**
+Windows and Linux actually measure disk capacity in **GiB** (Gibibyte), not **GB** (Gigabyte).
+They both abbreviate Gibibyte as **GB** <small>(which is the common abbreviation for Gigabyte!)</small> instead of **GiB**, which can be confusing. *I only know this now thanks to the research I did writing this post.*
+
+512GB equals 476GiB, and 1000GB (1TB) equals 931GiB.
+:::
+
 So if I can't do everything I want on Linux, I might as well just go back to Windows for the time being and I'll very likely do so soon.
 
 Maybe I'll go back to maining Linux one day, either if DVR actually becomes usable there or when I have more storage or a capable-enough PC, but that remains to be seen.

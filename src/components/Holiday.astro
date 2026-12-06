@@ -1,0 +1,66 @@
+---
+---
+<div class="snow-effect" id="snow-effect">
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+  <div class="snowflake"></div>
+</div>
+
+<style>
+  @supports (gap: 30px) {
+    :global(html.festive) {
+      background: linear-gradient(to bottom, rgb(33, 33, 33) 20%, rgb(160, 160, 160) 200%) no-repeat;
+      background-attachment: fixed;
+    }
+    .snow-effect {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: -1;
+    }
+    .snowflake {
+      position: absolute;
+      background-color: white;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      animation: snowfall linear infinite;
+      opacity: 0;
+    }
+    .snowflake:nth-child(1) {left: 15%; animation-duration: 35s; animation-delay: 5s}
+    .snowflake:nth-child(3) {left: 45%; animation-duration: 32s; animation-delay: 6s}
+    .snowflake:nth-child(5) {left: 75%; animation-duration: 31s; animation-delay: 7s}
+
+    @media (min-width: 1024px) {
+      .snowflake:nth-child(2) {left: 30%; animation-duration: 30s; animation-delay: 8s}
+      .snowflake:nth-child(4) {left: 60%; animation-duration: 38s; animation-delay: 2s}
+    }
+
+    @keyframes snowfall {
+      0% {transform: translateY(-5vh); opacity: 0.25}
+      50% {transform: translateY(100vh); opacity: 0}
+      100% {transform: translateY(100vh); opacity: 0}
+    }
+  }
+</style>
+
+<script is:inline>
+  const currentDate = new Date();
+  const currentMonth = currentDate.getMonth() + 1;
+
+  const params = new URLSearchParams(window.location.search);
+  const holidayTheme = params.get('festive');
+
+  if (holidayTheme === '1' || (holidayTheme !== '0' && (currentMonth === 12 || (currentMonth === 1 && currentDate.getDate() <= 6)))) {
+    const snowflakes = document.querySelector('.snow-effect');
+    snowflakes.style.display = 'block';
+    document.documentElement.classList.add('festive');
+  } else {
+    const snowflakes = document.querySelector('.snow-effect');
+    snowflakes.style.display = 'none';
+    document.documentElement.classList.remove('festive');
+  }
+</script>

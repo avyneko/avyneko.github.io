@@ -15,7 +15,7 @@
 @supports (gap: 30px) {
 html {
     color: rgba(230, 230, 230, 1);
-    background: linear-gradient(rgba(80, 76, 89, 1), rgb(46, 45, 56));
+    background: linear-gradient(rgba(80, 76, 89, 1), rgba(46, 45, 56, 1));
     background-attachment: fixed;
     font-family: "geist";
 }

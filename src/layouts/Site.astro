@@ -16,6 +16,7 @@ import '../styles/style.css';
 
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
+import Holiday from '../components/Holiday.astro';
 ---
 
 <!doctype html>
@@ -39,10 +40,7 @@ import Footer from '../components/Footer.astro';
             </div>
         <slot />
         </div>
-        <aside>
-            <slot name="footer">
-            <Footer />
-            </slot>
-        </aside>
+        <aside><slot name="footer"><Footer /></slot></aside>
+        <Holiday />
     </body>
 </html>

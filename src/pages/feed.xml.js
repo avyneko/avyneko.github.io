@@ -3,6 +3,7 @@ import rss from '@astrojs/rss';
 import { unified } from 'unified';
 import remarkParse from 'remark-parse';
 import remarkBreaks from 'remark-breaks';
+import remarkDirective from 'remark-directive';
 import remarkRehype from 'remark-rehype';
 import rehypeSlug from 'rehype-slug';
 import rehypeStringify from 'rehype-stringify';
@@ -27,29 +28,19 @@ export async function GET() {
   const content = unified()
   .use(remarkParse)
   .use(remarkBreaks)
+  .use(remarkDirective)
   .use(remarkRehype)
   .use(rehypeSlug)
   .use(rehypeStringify)
-  .use(rehypeToc, {
-    customizeTOC(toc) {
-      const hasEntries =
-        toc.children?.some(
-          child =>
-            child.tagName === 'ol' &&
-            child.children?.length
-        );
-      if (hasEntries) {
-        return {
-          type: 'element', tagName: 'div', children: [
-            { type: 'element', tagName: 'b', children: [{ type: 'text', value: 'In this article...' }]},
-            toc
-          ]
-        }
-      } else {
-        return null;
+  .use(rehypeToc, {customizeTOC(toc) {
+    const hasEntries = toc.children?.some(child => child.tagName === 'ol' && child.children?.length);
+      if (hasEntries) return {
+        type: 'element', tagName: 'div', children: [
+          { type: 'element', tagName: 'b', children: [{ type: 'text', value: 'In this article...' }]},
+          toc
+        ]
       }
-    }
-  })
+    }})
   .processSync(body)
   .toString();
 

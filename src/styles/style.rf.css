@@ -61,7 +61,7 @@ a #card {
     /* ancient browsers like IE dont apply pointer cursor on the entire box */
 }
 .box, .cbox {
-    margin: 10px;
+    margin: 10px 0;
     padding: 15px;
 }
 .box, pre,
@@ -91,7 +91,8 @@ pre, .button, .navbtn, .tag {
     transition: 0.2s;
     border: none;
 }
-.cboxcontent .button {
+.cboxcontent .button,
+.pagination .button {
     margin: 2px;
 }
 .pagination {
@@ -99,7 +100,9 @@ pre, .button, .navbtn, .tag {
     padding: 10px;
 }
 .pagination .button {
-    margin: 2px;
+    display: inline-block;
+    width: 25px;
+    height: 25px;
 }
 summary {
     width: fit-content;

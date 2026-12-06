@@ -10,7 +10,7 @@ export const cfg = {
 
   // ABOUT YOU
   // Except for the 'name' variable, everything is optional
-  name: "avyneko", // Your name/online alias
+  name: "AvyNeko", // Your name/online alias
   shortname: "Avery", // Shorter form of your name (used in descriptions and embeds)
   pronouns: "she/they", // Your pronouns
   timezone: "+1", // Your timezone in UTC/GMT
