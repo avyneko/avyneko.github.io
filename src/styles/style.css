@@ -116,15 +116,19 @@ details[open] summary::before {
     transform: translateX(0px) translateY(-2px) rotate(90deg);
 }
 .cbox summary::-webkit-details-marker,
-.cbox summary::marker,
-.mof--hidden {
+.cbox summary::marker {
     display: none;
 }
 .cboxcontent {
     padding: 2%;
 }
-[data-icon],
-.rf--hidden {
+.mof--hidden {
+    display: none;
+    /* would put this under .cbox summary::marker but some older browsers ignore this rule if it's not separate
+    from the rest causing elements from the fallback layout to leak into the modern layout */
+}
+.rf--hidden,
+[data-icon] {
     display: inline-block;
 }
 [data-icon] {
