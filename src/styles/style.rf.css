@@ -23,11 +23,11 @@ h2 {
 h3 {
     font-size: 24px;
 }
-.mof--hidden {
-    display: inline-block;
-}
 .rf--hidden {
     display: none;
+}
+.mof--hidden {
+    display: inline-block;
 }
 .navbar {
     display: none;
