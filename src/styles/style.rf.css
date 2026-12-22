@@ -26,12 +26,6 @@ h2 {
 h3 {
     font-size: 24px;
 }
-.rf--hidden {
-    display: none;
-}
-.mof--hidden {
-    display: inline-block;
-}
 [data-icon] {
     display: none;
 }

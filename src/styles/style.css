@@ -12,6 +12,12 @@
     font-family: "cause";
     src: url("/fonts/cause.ttf");
 }
+.rf--hidden {
+    display: none;
+}
+.mof--hidden {
+    display: inline-block;
+}
 @supports (gap: 30px) {
 html {
     color: rgba(230, 230, 230, 1);
